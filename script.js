@@ -308,3 +308,4 @@ function loadScript(src, isAsync = true) {
   document.body.appendChild(script);
 }
 loadScript("https://static.elfsight.com/platform/platform.js");
+loadScript("https://widget.gorillaroofleads.com/index.js");
