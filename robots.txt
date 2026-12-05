@@ -3,12 +3,10 @@
 User-agent: *
 Allow: /
 
-# Block internal or sensitive directories
+# Block internal or temporary directories
 Disallow: /admin/
 Disallow: /cgi-bin/
 Disallow: /tmp/
-Disallow: /privacypolicy/
-Disallow: /termsofservice/
 
 # Sitemap location
 Sitemap: https://www.roosterroofingnow.com/sitemap.xml
